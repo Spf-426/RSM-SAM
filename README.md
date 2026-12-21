@@ -21,10 +21,3 @@ pip install -r requirements.txt
 
 - Download the predicted saliency maps on EORSSD, ORSSD and ORSI-4199 from [Baidu Pan](https://pan.baidu.com/s/1qKNlFCCItTGKtXHbZbzN3g?pwd=1234) (Code: 1234).
 
-## Evaluation
-
-```bash
-python eval.py --pred-path predictions/EORSSD --gt-path data/EORSSD/test/GT
-```
-
-`test.py` requires an RSM-SAM checkpoint (not included). `train.py` displays pseudocode only.
