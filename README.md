@@ -19,8 +19,7 @@ pip install -r requirements.txt
 
 ## Saliency Maps
 
-EORSSD, ORSSD and ORSI-4199 · Baidu Pan link pending
-<!-- Replace the line above with: EORSSD, ORSSD and ORSI-4199 · [Baidu Pan](MAPS_URL) (Code: MAPS_CODE) -->
+- Download the predicted saliency maps on EORSSD, ORSSD and ORSI-4199 from [Baidu Pan](https://pan.baidu.com/s/1qKNlFCCItTGKtXHbZbzN3g?pwd=1234) (Code: 1234).
 
 ## Evaluation
 
