@@ -1,4 +1,4 @@
-"""Training outline only. This release does not implement training."""
+
 import argparse
 
 OUTLINE = """
